@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#11110f">
+  <meta name="description" content="The personal profile website of As Ad Ahnaf.">
+  <title>AHNAF. — Personal Profile</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="progress" aria-hidden="true"><span id="progressBar"></span></div>
+
+  <header class="header">
+    <nav class="nav shell" aria-label="Main navigation">
+      <a class="wordmark" href="#home" aria-label="Ahnaf home">AHNAF<span>.</span></a>
+      <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+      <div class="nav-links">
+        <a class="nav-link active" href="#home">Home</a>
+        <a class="nav-link" href="#personal">Personal</a>
+        <a class="nav-link" href="#about">About</a>
+        <a class="nav-link" href="#education">Education</a>
+      </div>
+      <div class="nav-right">
+        <button class="theme-toggle" type="button" aria-label="Switch to light theme" aria-pressed="false">
+          <span class="theme-symbol">☼</span><span class="theme-name">Light</span>
+        </button>
+        <a class="nav-cta" href="#personal">Explore profile <span>↗</span></a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero shell" id="home">
+      <div class="hero-copy reveal">
+        <div class="eyebrow"><span class="eyebrow-line"></span> PERSONAL PROFILE <span class="eyebrow-index">01 — 04</span></div>
+        <p class="hero-greeting">Hello, welcome to my space</p>
+        <h1>I'm As Ad<br><em>Ahnaf.</em></h1>
+        <p class="hero-description">Welcome to my personal profile website. Explore my interests, skills, education, and personal journey.</p>
+        <div class="hero-actions">
+          <a class="button button-gold" href="#personal">Explore profile <span>↘</span></a>
+          <a class="underlink" href="#about">Get to know me <span>→</span></a>
+        </div>
+        <div class="hero-meta"><span>STUDENT</span><i></i><span>RAJCPSC</span></div>
+      </div>
+
+      <div class="hero-art reveal" aria-label="Personal profile monogram artwork">
+        <div class="art-orbit orbit-a"></div><div class="art-orbit orbit-b"></div>
+        <div class="art-card">
+          <div class="art-top"><span>PERSONAL PROFILE</span><span>EST. 2026</span></div>
+          <div class="art-monogram">A<span>.</span></div>
+          <div class="art-rule"></div>
+          <div class="art-name">AS AD AHNAF</div>
+          <p>A space for ideas, interests<br>and personal growth.</p>
+          <div class="art-bottom"><span>✳</span><span>AN INTRODUCTION</span><span class="art-bottom-rule"></span></div>
+        </div>
+        <div class="art-caption"><span>01</span> / INTRODUCTION</div>
+      </div>
+      <a class="scroll-cue" href="#personal"><span class="scroll-line"></span> SCROLL TO EXPLORE</a>
+    </section>
+
+    <section class="section shell" id="personal">
+      <div class="section-heading reveal">
+        <div><p class="section-kicker">01 / PROFILE</p><h2>Personal <em>information</em></h2></div>
+        <p class="section-intro">A few details that introduce who I am.</p>
+      </div>
+      <div class="profile-layout">
+        <article class="identity-card reveal">
+          <div class="identity-top"><span>IDENTITY CARD</span><span>✳</span></div>
+          <div class="identity-mark">A<span>.</span></div>
+          <h3>As Ad Ahnaf</h3>
+          <p class="identity-sub">Personal profile</p>
+          <div class="identity-line"></div>
+          <div class="identity-location"><span>BASED IN</span><strong>Bangladesh</strong></div>
+          <div class="identity-index">A / 01</div>
+        </article>
+        <div class="details-grid">
+          <article class="detail reveal"><span class="detail-no">01</span><span class="detail-label">FULL NAME</span><strong>As Ad Ahnaf</strong></article>
+          <article class="detail reveal"><span class="detail-no">02</span><span class="detail-label">NICKNAME</span><strong>Ahnaf</strong></article>
+          <article class="detail reveal"><span class="detail-no">03</span><span class="detail-label">DATE OF BIRTH</span><strong>23 January 2010</strong></article>
+          <article class="detail reveal"><span class="detail-no">04</span><span class="detail-label">GENDER</span><strong>Male</strong></article>
+          <article class="detail detail-wide reveal"><span class="detail-no">05</span><span class="detail-label">NATIONALITY</span><strong>Bangladeshi</strong><span class="country-mark">BD</span></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="about-section" id="about">
+      <div class="shell about-layout">
+        <div class="about-heading reveal">
+          <p class="section-kicker">02 / ABOUT ME</p>
+          <h2>A little about<br><em>who I am.</em></h2>
+          <div class="quote-mark">“</div>
+        </div>
+        <div class="about-copy reveal">
+          <p class="about-quote">I am a student with a strong interest in <em>technology and computers.</em> I enjoy exploring new technologies and building creative projects.</p>
+          <div class="about-signature"><span></span> CURIOUS BY NATURE. CREATIVE BY CHOICE.</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section shell" id="education">
+      <div class="section-heading reveal">
+        <div><p class="section-kicker">03 / EDUCATION</p><h2>My learning <em>journey</em></h2></div>
+        <p class="section-intro">The academic chapter I am currently working on.</p>
+      </div>
+      <article class="education-card reveal">
+        <div class="education-symbol">✧</div>
+        <div class="education-main">
+          <span class="education-label">CURRENT EDUCATION</span>
+          <h3>Rajshahi Cantonment<br>Public School &amp; College</h3>
+          <p>Bangladesh</p>
+        </div>
+        <div class="education-divider"></div>
+        <div class="education-stat"><span>LEVEL</span><strong>Class XI</strong></div>
+        <div class="education-stat"><span>GROUP</span><strong>Business Studies</strong></div>
+        <div class="education-watermark">EDU</div>
+      </article>
+    </section>
+
+    <section class="closing shell reveal">
+      <p class="section-kicker">THANK YOU FOR VISITING</p>
+      <h2>Every journey starts<br>with <em>curiosity.</em></h2>
+      <a class="button button-outline" href="#home">Back to top <span>↑</span></a>
+      <div class="closing-index">AHNAF. — PERSONAL PROFILE</div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="shell footer-inner">
+      <a class="wordmark" href="#home">AHNAF<span>.</span></a>
+      <p>© 2026 Ahnaf. All Rights Reserved.</p>
+      <a class="footer-top" href="#home" aria-label="Back to top">↑</a>
+    </div>
+  </footer>
+</body>
+</html>
